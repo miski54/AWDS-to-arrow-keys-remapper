@@ -7,7 +7,7 @@ I made this when playing games that don't have AWDS movement support. In my case
 No, it works for any game that doesn't have AWDS movement support.
 # Installation
 If you don't have AutoHotkey installed, you can either download the [AWDS to Arrow Keys Subway Surfers Script.exe](AWDS to Arrow Keys Subway Surfers Script.exe) file, or download both the [main.ahk](main.ahk) file and AutoHotkey from the [official website](https://www.autohotkey.com/).
-> ![NOTE]
+> [!NOTE]
 > This version of the remapper reqires AutoHotkey v2.0, so if you're downloading AutoHotkey, make sure to install the correct version.
 # Usage
 1. Double-click either `AWDS to Arrow Keys Subway Surfers Script.exe` or `main.ahk` to start the script.
