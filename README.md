@@ -1,6 +1,6 @@
 # AWDS to arrow keys remapper
 AWDS to arrow keys remapper is a program that remaps the A, W, D and S keys to arrow keys.\
-It's very self explanatory so thats it for this
+It's very self explanatory so thats it for this.
 # Why I made this
 I made this when playing games that don't have AWDS movement support. In my case, it was for Subway Surfers — I play the no coin challenge and needed a quick fix for my issue.
 # Does it only work for Subway Surfers?
